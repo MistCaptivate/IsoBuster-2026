@@ -1,0 +1,24 @@
+{
+  "repo": "isobuster-2026",
+  "product": "IsoBuster 2026",
+  "product_title": "IsoBuster 2026",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "isobuster",
+    "isobuster-app",
+    "isobuster-2026",
+    "desktop-utility",
+    "windows-tools",
+    "how-to-install-isobuster",
+    "how-to-setup-isobuster",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "mylunora.art"
+}
